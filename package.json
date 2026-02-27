@@ -4,6 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "dashboard:dev": "next dev",
+    "dashboard:build": "next build",
+    "dashboard:start": "next start",
     "start": "node src/index.js",
     "dev": "nodemon src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -15,11 +18,14 @@
     "@openrouter/sdk": "^0.2.9",
     "axios": "^1.13.2",
     "dotenv": "^17.2.3",
+    "next": "^14.2.33",
     "node-telegram-bot-api": "^0.66.0",
     "playwright": "^1.45.3",
     "puppeteer": "^24.31.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
     "sqlite3": "^5.1.7"
   },
   "devDependencies": {
